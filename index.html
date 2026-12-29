@@ -170,6 +170,12 @@ h1{margin:0;color:var(--ivory);font-family:var(--serif);font-weight:400;line-hei
  .hero-copy .hook .opening{font-size:25px}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.socials a{transition:none}.socials a:hover{transform:none}}
+.socials a.questionnaire-link{min-height:44px;padding:0 14px;color:var(--ivory);font-family:var(--sans);border:1px solid var(--ivory);border-radius:2px;background:transparent;text-align:center}
+.socials a.questionnaire-link:hover{color:var(--amber)}
+@media(max-width:760px){
+  .socials{min-width:0;flex-wrap:wrap;justify-content:flex-end;row-gap:0}
+  .socials a.questionnaire-link{flex:0 0 100%;max-width:100%;padding:0 8px;line-height:1.25}
+}
 </style>
 </head>
 <body>
@@ -211,6 +217,7 @@ h1{margin:0;color:var(--ivory);font-family:var(--serif);font-weight:400;line-hei
       <span class="brand-name">La ley de los ausentes</span>
     </a>
       <nav class="socials" aria-label="Redes sociales y contacto">
+      <a class="questionnaire-link" href="https://laleydelosausentes.com/cuestionario" target="_self">Responde el cuestionario</a>
       <a aria-label="Instagram" href="https://www.instagram.com/laleydelosausentes/" target="_blank" rel="noopener noreferrer">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg><span class="nav-label">Instagram</span>
       </a>
